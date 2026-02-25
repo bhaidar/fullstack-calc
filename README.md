@@ -2,6 +2,9 @@
 
 A full-stack calculator application built with Laravel 12, Vue 3, and Inertia.js. Features a responsive calculator UI with expression chaining, calculation history with a ticker-tape display, and keyboard input support.
 
+<img width="1347" height="993" alt="image" src="https://github.com/user-attachments/assets/6d30f870-6acb-4d23-8c83-37cbcb685dc3" />
+
+
 ## Tech Stack
 
 - **Backend:** Laravel 12, PHP 8.5
